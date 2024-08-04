@@ -137,6 +137,7 @@ Tomcat 的依赖管理是使用的 ant，但是现在企业基本上都使用 ma
 # 将当前项目转换为Maven项目
 Add as Maven Project
 ![image](https://github.com/user-attachments/assets/bd4fcf20-5e97-4181-9658-d8124e97bae0)
+mvn reload一下, 会把java当成source root
 
 # 配置Project SDK
 ![image](https://github.com/user-attachments/assets/724a96fb-b5cb-404c-8491-14e456bd2c7f)
