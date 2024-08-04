@@ -5,7 +5,7 @@
 Tomcat 的依赖管理是使用的 ant，但是现在企业基本上都使用 maven 进行项目的依赖管理。
 
 进入目录，创建一个 pom.xml 文件，文件内部如下：
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <project xmlns="http://maven.apache.org/POM/4.0.0"
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -143,7 +143,7 @@ Add as Maven Project
 
 # 配置JDTCompiler.java文件
 当前我的tomcat源码项目配置的jdk是1.8，所以我需要将1.8之后的版本全部注释掉，如果你的tomcat版本、jdk版本都与我的一样可以复制我的JDTCompiler.java文件 ：
-```
+```java
 /*
  * Licensed to the Apache Software Foundation (ASF) under one or more
  * contributor license agreements.  See the NOTICE file distributed with
@@ -700,7 +700,7 @@ public class JDTCompiler extends org.apache.jasper.compiler.Compiler {
 ```
 # 控制台乱码解决
 修改org.apache.jasper.compiler.Localizer中getMessage(String errCode)方法
-```
+```java
     public static String getMessage(String errCode) {
         String errMsg = errCode;
         try {
@@ -722,7 +722,7 @@ public class JDTCompiler extends org.apache.jasper.compiler.Compiler {
 ```
 
 修改org.apache.tomcat.util.res.StringManager中getString(String key)方法
-```
+```java
     public String getString(String key) {
         if (key == null) {
             String msg = "key may not have a null value";
@@ -765,7 +765,7 @@ public class JDTCompiler extends org.apache.jasper.compiler.Compiler {
 添加JSP解析器并初始化
 
 修改org.apache.catalina.startup.ContextConfig中configureStart()方法
-```
+```java
     protected synchronized void configureStart() {
         // Called from StandardContext.start()
  
@@ -830,7 +830,7 @@ public class JDTCompiler extends org.apache.jasper.compiler.Compiler {
 ![image](https://github.com/user-attachments/assets/40d26a17-ced2-4ade-8ad3-fd5483881b2a)
 
 # 配置用户名和密码
-```
+```xml
 <user username="admin" password="admin" roles="manager-gui,manager-script,role1,tomcat"/>
 ```
 ![image](https://github.com/user-attachments/assets/b79ce510-2f31-4274-b6af-088ce07016e9)
