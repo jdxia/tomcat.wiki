@@ -862,7 +862,6 @@ Tomcat 的入口类是 org.apache.catalina.startup.Bootstrap ，接着就是启�
 
 <img width="596" alt="image" src="https://github.com/user-attachments/assets/29fc9a4d-e730-400c-b7b9-388d68c01c86">
 
-![image](https://github.com/user-attachments/assets/d2504044-bd2e-4503-ac87-2f33fc25cf64)
 
 # 访问url
 http://localhost:8080/
