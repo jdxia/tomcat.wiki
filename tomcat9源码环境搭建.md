@@ -841,7 +841,8 @@ public class JDTCompiler extends org.apache.jasper.compiler.Compiler {
 ![image](https://github.com/user-attachments/assets/b79ce510-2f31-4274-b6af-088ce07016e9)
 
 # 目录标记为源码
-<img width="704" alt="image" src="https://github.com/user-attachments/assets/b57d3e83-f7d8-4b3e-bb58-09c6a7506d50">
+
+![image](https://github.com/user-attachments/assets/48ac56cd-a117-4869-9e5c-269e5f89c9bd)
 
 
 # 注意
@@ -877,3 +878,4 @@ Tomcat 的入口类是 org.apache.catalina.startup.Bootstrap ，接着就是启�
 # 访问url
 http://localhost:8080/
 
+http://localhost:8080/examples/
