@@ -709,13 +709,10 @@ public class JDTCompiler extends org.apache.jasper.compiler.Compiler {
                 errMsg = bundle.getString(errCode);
  
                 //解决tomcat源码项目中编码集问题
-                // try catch记得加
-                errMsg = new String(errMsg.getBytes("ISO-8859-1"),StandardCharsets.UTF_8);
+                errMsg = new String(errMsg.getBytes(StandardCharsets.ISO_8859_1), StandardCharsets.UTF_8);
             }
         } catch (MissingResourceException e) {
  
-        } catch (UnsupportedEncodingException e) {
-            e.printStackTrace();
         }
  
         return errMsg;
@@ -739,7 +736,7 @@ public class JDTCompiler extends org.apache.jasper.compiler.Compiler {
  
                 //解决tomcat源码项目中编码集问题
                 // try catch记得加
-                str = new String(str.getBytes("ISO-8859-1"),StandardCharsets.UTF_8);
+                str = new String(str.getBytes(StandardCharsets.ISO_8859_1), StandardCharsets.UTF_8);
             }
         } catch (MissingResourceException mre) {
             // bad: shouldn't mask an exception the following way:
@@ -754,8 +751,6 @@ public class JDTCompiler extends org.apache.jasper.compiler.Compiler {
             // simply return null. Calling code can then do
             // a null check.
             str = null;
-        } catch (UnsupportedEncodingException e) {
-            e.printStackTrace();
         }
  
         return str;
