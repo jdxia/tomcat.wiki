@@ -776,7 +776,9 @@ public class JDTCompiler extends org.apache.jasper.compiler.Compiler {
                     Boolean.valueOf(context.getXmlNamespaceAware())));
         }
  
+        // 读取 Web 项目配置 (web.xml 配置)
         webConfig();
+
         //添加JSP解析器初始化
         // 包记得导入一下
         context.addServletContainerInitializer(new JasperInitializer(), null);
@@ -830,6 +832,8 @@ public class JDTCompiler extends org.apache.jasper.compiler.Compiler {
 <user username="admin" password="admin" roles="manager-gui,manager-script,role1,tomcat"/>
 ```
 ![image](https://github.com/user-attachments/assets/b79ce510-2f31-4274-b6af-088ce07016e9)
+# 注意
+<img width="913" alt="image" src="https://github.com/user-attachments/assets/1b46b30a-0767-441c-a8a6-635d7ae35511">
 
 
 # 启动tomcat
