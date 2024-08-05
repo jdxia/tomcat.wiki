@@ -834,8 +834,7 @@ public class JDTCompiler extends org.apache.jasper.compiler.Compiler {
 ![image](https://github.com/user-attachments/assets/b79ce510-2f31-4274-b6af-088ce07016e9)
 
 # 注意
-移除这个, 这个改java版本还改不了
-<img width="903" alt="image" src="https://github.com/user-attachments/assets/7d3591dd-db3d-4ec5-acc2-0d4581d9792e">
+
 设置字节码版本
 <img width="897" alt="image" src="https://github.com/user-attachments/assets/20c66cd4-2905-4719-ad47-01d570718018">
 
@@ -860,6 +859,9 @@ Tomcat 的入口类是 org.apache.catalina.startup.Bootstrap ，接着就是启�
 ```
 配置Application
 ![image](https://github.com/user-attachments/assets/048d896c-b347-489a-9317-1bd0d59bb30d)
+
+<img width="596" alt="image" src="https://github.com/user-attachments/assets/29fc9a4d-e730-400c-b7b9-388d68c01c86">
+
 ![image](https://github.com/user-attachments/assets/d2504044-bd2e-4503-ac87-2f33fc25cf64)
 
 # 访问url
