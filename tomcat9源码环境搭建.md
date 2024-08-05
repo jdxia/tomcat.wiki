@@ -50,6 +50,13 @@ Tomcat 的依赖管理是使用的 ant，但是现在企业基本上都使用 ma
   <dependencies>
 
     <dependency>
+      <groupId>javax.servlet</groupId>
+      <artifactId>javax.servlet-api</artifactId>
+      <version>4.0.1</version>
+      <scope>provided</scope>
+    </dependency>
+
+    <dependency>
       <groupId>junit</groupId>
       <artifactId>junit</artifactId>
       <version>4.12</version>
@@ -832,6 +839,10 @@ public class JDTCompiler extends org.apache.jasper.compiler.Compiler {
 <user username="admin" password="admin" roles="manager-gui,manager-script,role1,tomcat"/>
 ```
 ![image](https://github.com/user-attachments/assets/b79ce510-2f31-4274-b6af-088ce07016e9)
+
+# 目录标记为源码
+<img width="704" alt="image" src="https://github.com/user-attachments/assets/b57d3e83-f7d8-4b3e-bb58-09c6a7506d50">
+
 
 # 注意
 
