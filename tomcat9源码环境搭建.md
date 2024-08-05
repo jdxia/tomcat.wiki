@@ -832,8 +832,12 @@ public class JDTCompiler extends org.apache.jasper.compiler.Compiler {
 <user username="admin" password="admin" roles="manager-gui,manager-script,role1,tomcat"/>
 ```
 ![image](https://github.com/user-attachments/assets/b79ce510-2f31-4274-b6af-088ce07016e9)
+
 # 注意
-<img width="913" alt="image" src="https://github.com/user-attachments/assets/1b46b30a-0767-441c-a8a6-635d7ae35511">
+移除这个, 这个改java版本还改不了
+<img width="903" alt="image" src="https://github.com/user-attachments/assets/7d3591dd-db3d-4ec5-acc2-0d4581d9792e">
+设置字节码版本
+<img width="897" alt="image" src="https://github.com/user-attachments/assets/20c66cd4-2905-4719-ad47-01d570718018">
 
 
 # 启动tomcat
