@@ -879,3 +879,78 @@ Tomcat 的入口类是 org.apache.catalina.startup.Bootstrap ，接着就是启�
 http://localhost:8080/
 
 http://localhost:8080/examples/
+
+# 自己写个servlet
+```
+myapp/WEB-INF/web.xml
+
+myapp/WEB-INF/classes/MyServlet.class
+```
+![image](https://github.com/user-attachments/assets/67de11ca-2aa2-4ad8-967c-ed460e10939f)
+
+1. 建立目录结构, 把classes作为源码根目录
+2. MyServlet.java
+```java
+import java.io.IOException;
+import java.io.PrintWriter;
+
+import javax.servlet.ServletException;
+import javax.servlet.http.HttpServlet;
+import javax.servlet.http.HttpServletRequest;
+import javax.servlet.http.HttpServletResponse;
+
+
+public class MyServlet extends HttpServlet {
+
+    // get http://localhost:8080/myapp/myservlet
+    @Override
+    protected void doGet(HttpServletRequest request, HttpServletResponse response)
+    throws ServletException, IOException {
+
+        System.out.println("==========> MyServlet 在处理get（）请求...");
+        PrintWriter out = response.getWriter();
+        response.setContentType("text/html;charset=utf-8");
+        out.println("<strong>My Servlet get!</strong><br>");
+    }
+
+    // post http://localhost:8080/myapp/myservlet
+    @Override
+    protected void doPost(HttpServletRequest request, HttpServletResponse response)
+    throws ServletException, IOException {
+
+        System.out.println("==========> MyServlet 在处理post（）请求...");
+        PrintWriter out = response.getWriter();
+        response.setContentType("text/html;charset=utf-8");
+        out.println("<strong>My Servlet post!</strong><br>");
+    }
+
+}
+```
+
+3. web.xml
+```java
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee
+  http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd"
+  version="4.0"
+  metadata-complete="true">
+
+  <description> Servlet Example. </description>
+  <display-name> MyServlet Example </display-name>
+  <request-character-encoding>UTF-8</request-character-encoding>
+
+  <!-- servlet 和 servlet-mapping 这两个标签里的 servlet-name 要保持一致 -->
+  <servlet>
+    <servlet-name>myServlet</servlet-name>
+    <servlet-class>MyServlet</servlet-class>
+  </servlet>
+
+  <servlet-mapping>
+    <servlet-name>myServlet</servlet-name>
+    <url-pattern>/myservlet</url-pattern>
+  </servlet-mapping>
+
+</web-app>
+```
