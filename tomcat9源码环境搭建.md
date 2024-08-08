@@ -905,22 +905,25 @@ public class MyServlet extends HttpServlet {
     // get http://localhost:8080/myapp/myservlet
     @Override
     protected void doGet(HttpServletRequest request, HttpServletResponse response)
-    throws ServletException, IOException {
+        throws ServletException, IOException {
 
         System.out.println("==========> MyServlet 在处理get（）请求...");
-        PrintWriter out = response.getWriter();
+
         response.setContentType("text/html;charset=utf-8");
+        // 如果调这个方法之前没有指定Response的字符编码，就用默认的ISO-8859-1，ISO-8859-1不包括中文字符。
+        PrintWriter out = response.getWriter();
         out.println("<strong>My Servlet get!</strong><br>");
     }
 
     // post http://localhost:8080/myapp/myservlet
     @Override
     protected void doPost(HttpServletRequest request, HttpServletResponse response)
-    throws ServletException, IOException {
+        throws ServletException, IOException {
 
         System.out.println("==========> MyServlet 在处理post（）请求...");
-        PrintWriter out = response.getWriter();
+
         response.setContentType("text/html;charset=utf-8");
+        PrintWriter out = response.getWriter();
         out.println("<strong>My Servlet post!</strong><br>");
     }
 
